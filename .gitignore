@@ -2,3 +2,4 @@
 .env.*
 *.key
 credentials*.json
+graphify-out

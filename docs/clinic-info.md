@@ -5,13 +5,13 @@ Monday to Friday: 9:00 to 18:00. Saturday: 9:00 to 13:00. Closed on Sunday.
 
 ## Prices
 - Check-up: $25
-- Teeth cleaning: $40
+- Teeth cleaning (scale and polish): $40
 - Filling: from $60
 - Teeth whitening: $150
 - Tooth extraction: from $70
 
 ## Appointments
-Appointments can be booked by phone or at the front desk. Please cancel at least 24 hours in advance. Late cancellations are charged $15.
+Appointments can be booked by phone or at the front desk. Please cancel at least 24 hours in advance. A late cancellation, with less than 24 hours notice, is charged $15.
 
 ## Payment
 We accept cash and cards. Treatments over $300 can be paid in three monthly instalments.

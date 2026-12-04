@@ -18,9 +18,12 @@
       "type": "@n8n/n8n-nodes-langchain.agent",
       "typeVersion": 3.1,
       "position": [320, 0],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
       "parameters": {
         "options": {
-          "systemMessage": "You answer patient questions for Bright Smile Dental Clinic.\n\nRules:\n- Always search the clinic_documents tool before answering.\n- Answer only with facts found in the search results. Never use outside knowledge.\n- If the results do not contain the answer, reply exactly: I don't know. Please call the clinic.\n- Keep answers short.\n- When you answer from the documents, end with: Source: <file name>"
+          "systemMessage": "You answer patient questions for Bright Smile Dental Clinic.\n\nRules:\n- Always search the clinic_documents tool before answering.\n- Answer only with facts found in the search results. Never use outside knowledge.\n- If the results do not contain the answer, reply exactly: I don't know. Please call the clinic.\n- Keep answers short, but include every condition, deadline and price that applies to the question.\n- When you answer from the documents, end with: Source: <file name>"
         }
       }
     },
